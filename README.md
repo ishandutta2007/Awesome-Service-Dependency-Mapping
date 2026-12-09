@@ -132,3 +132,7 @@ Your support keeps this list fresh, accurate, and growing. Thank you! 🙏
   <strong>Made for SREs, platform engineers, and architects evaluating service dependency discovery and CMDB infrastructure.</strong><br>
   Let's make service dependency mapping more open, observable, and operationally honest. 🚀
 </p>
+
+<!-- 
+SEO Keywords: service dependency mapping, application topology discovery, CMDB, runtime service graphs, observability tools, microservices architecture, platform engineering, SRE, DevOps, Kubernetes, eBPF, distributed tracing, service mesh, infrastructure monitoring, application performance monitoring, APM, configuration management database, service catalog, developer portal, Backstage, Coroot, Datadog, Dynatrace, ServiceNow, New Relic, AppDynamics
+-->
