@@ -18,7 +18,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Service-Dependency-Mapping?style=flat-square&label=Stars&logo=github" alt="GitHub Stars"/>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Service-Dependency-Mapping?style=flat-square&label=Stars&logo=github" alt="GitHub_Stars"/>
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Service-Dependency-Mapping?style=flat-square&label=Forks&logo=github" alt="GitHub Forks"/>
   <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Service-Dependency-Mapping?style=flat-square&label=Issues&logo=github" alt="GitHub Issues"/>
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Service-Dependency-Mapping?style=flat-square&label=Last%20Commit&logo=github" alt="Last Commit"/>
@@ -60,9 +60,9 @@ The **Service Dependency Mapping & Application Topology** market is estimated at
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.*
 
-| Stars | Project | Description | License | Discovery Method | Stars Badge |
+| GitHub_Stars | Project | Description | License | Discovery Method | Stars_Badge |
 |-------|---------|-------------|---------|------------------|-------------|
 | 35,007 | **[Backstage](https://github.com/backstage/backstage)** | CNCF incubating developer portal framework with Software Catalog modeling `Component`, `System`, `Resource`, `API` entities. Dependencies declared via `dependsOn`/`providesApis` in `catalog-info.yaml`. Rich plugin ecosystem. **Requires explicit registration.** | Apache-2.0 | Curated catalog (static YAML) + plugins | [![Backstage Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers) |
 | 8,050 | **[Coroot](https://github.com/coroot/coroot)** | eBPF-powered observability platform with **automatic service discovery & dependency mapping**. Captures kernel-level network traffic to map service-to-service calls, latency, errors without code changes/sidecars. Single-container deployment with embedded ClickHouse & Prometheus. | Apache-2.0 | Runtime (eBPF) | [![Coroot Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers) |
@@ -72,7 +72,7 @@ The **Service Dependency Mapping & Application Topology** market is estimated at
 
 ### Additional Strong Open-Source Options
 
-| Stars | Project | Description | License | Discovery Method |
+| GitHub_Stars | Project | Description | License | Discovery Method |
 |-------|---------|-------------|---------|------------------|
 | — | **[Imbi](https://github.com/AWeber/imbi-api)** | DevOps service management platform (BSD-3-Clause) with graph-based dependency tracking using Apache AGE (PostgreSQL graph extension). Models Organizations, Teams, Projects, Environments with `MANAGED_BY`, `OWNED_BY`, `DEPLOYED_IN` relationships. FastAPI backend with vector search & AI query support. | BSD-3-Clause | Curated + graph relationships |
 | — | **[Kubedian](https://github.com/eshu-hq/kubedian)** | Kubernetes-native tool reconstructing service dependency graphs from manifests—Kustomize, Deployment env vars, ConfigMaps, Helm, Istio/Ingress. Exposes graph as SQLite with CLI queries (`callers`, `callees`, `trace`, `impact`) and MCP server for AI agents. Does not run the cluster; derives topology from deployment reality. | Apache-2.0 | Static manifest analysis |
@@ -90,7 +90,7 @@ The **Service Dependency Mapping & Application Topology** market is estimated at
 1. **Fork** the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, pricing (for SaaS), free tier details, company size context, and whether it's SaaS or open-source.
-4. For open-source: ensure star count is current and badge links to stargazers page.
+4. For open-source: ensure Stars_Count is current and badge links to stargazers page.
 5. Submit PR with a short explanation.
 
 ⭐ **Star the repo if you find it useful!**
